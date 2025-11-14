@@ -1,0 +1,31 @@
+<resources>
+    <string name="app_name">MemoriasExample</string>
+    
+    <!-- Títulos -->
+    <string name="titulo_app">Ejemplo de Memoria Interna</string>
+    <string name="titulo_guardar">Guardar Archivo</string>
+    <string name="titulo_leer">Leer Archivo</string>
+    <string name="titulo_gestionar">Gestionar Archivos</string>
+    
+    <!-- Hints -->
+    <string name="hint_nombre_archivo">Nombre del archivo</string>
+    <string name="hint_contenido">Escribe el contenido aquí</string>
+    
+    <!-- Botones -->
+    <string name="btn_guardar">Guardar en Memoria Interna</string>
+    <string name="btn_leer">Leer Archivo</string>
+    <string name="btn_listar">Listar Todos los Archivos</string>
+    <string name="btn_eliminar">Eliminar Archivo</string>
+    
+    <!-- Mensajes -->
+    <string name="contenido_vacio">El contenido aparecerá aquí…</string>
+    <string name="lista_vacia">No hay archivos guardados</string>
+    <string name="error_nombre_vacio">Por favor, ingresa un nombre de archivo</string>
+    <string name="error_contenido_vacio">Por favor, ingresa algún contenido</string>
+    <string name="exito_guardar">Archivo guardado exitosamente</string>
+    <string name="error_guardar">Error al guardar el archivo</string>
+    <string name="error_leer">Error al leer el archivo o no existe</string>
+    <string name="exito_eliminar">Archivo eliminado exitosamente</string>
+    <string name="error_eliminar">Error al eliminar el archivo o no existe</string>
+    <string name="info_ruta">Ruta: %1$s</string>
+</resources>
